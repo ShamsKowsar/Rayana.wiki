@@ -1,4 +1,5 @@
 RAYANA Server is consisted from several modules:
+
 ![RAYANA Server (1)](https://github.com/ShamsKowsar/Rayana/assets/22002709/62c44008-61a7-4990-8e47-5597743e1549)
 
 It is meant to both process recording files and perform closed-loop experiment.
